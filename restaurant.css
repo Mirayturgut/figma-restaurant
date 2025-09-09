@@ -1,0 +1,54 @@
+.restaurant {
+  background: linear-gradient(to right, #A45343, #E75335);
+  width: 1662px;
+  height: 1024px;
+  display: flex;
+  box-sizing: border-box;
+  
+}
+.burger{
+  right: 120px;
+  bottom: 0;
+  height: 891px;   /* buradan küçült/büyüt */
+  z-index: 1;      /* yazıların altında */
+  margin-top: 133px;
+}
+.content{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  width: 517px;
+  height: 598px;
+  left: 165px;
+  z-index: 2;
+  flex-direction: column; /* alt alta gelsin */
+  gap: 24px;             /* elemanlar arasında boşluk */
+}
+.eyebrow{
+  font-size: 160px;
+  font-weight: 700;
+  line-height: 127px;
+  letter-spacing: -1.58px;
+  margin-left: 165px;
+  margin-top: 223px ;
+  text-align: left;
+  margin-bottom: 8px;
+  color: white;
+}
+.title{
+  width: 517px;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 34px;
+  letter-spacing: 0px;
+  margin-left: 165px;
+  margin-bottom: 35px;
+  gap: 35px;
+  text-align: left;
+  color: white;
+  gap: 24px;
+}
+.price img {
+  height: 173px;
+  width: 517px;
+  margin-left: 165px;
+  margin-top: 24px;
+}
